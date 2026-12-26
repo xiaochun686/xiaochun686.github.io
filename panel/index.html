@@ -133,9 +133,9 @@
     </script>
     <script>
 (function(){
-  var apiBase="https://b30f6fff48ce06.app.lhr.life";
+  var apiBase="https://panel-api.xiaochun686.workers.dev";
   function loadCfg(u,h){try{var x=new XMLHttpRequest();x.open('GET',u,false);if(h)x.setRequestHeader('Accept',h);x.send(null);if(x.status===200){var c=JSON.parse(x.responseText);if(c&&c.apiBase)return c.apiBase;}}catch(e){}return '';}
-  apiBase=loadCfg('https://raw.githubusercontent.com/xiaochun686/xiaochun686.github.io/main/panel/panel-config.json?t='+Date.now())||loadCfg('./panel-config.json?t='+Date.now())||apiBase;
+  
   apiBase=String(apiBase||'').replace(/\/$/,'');
   window.__PANEL_API_BASE__=apiBase;
   function rw(u){
