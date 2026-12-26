@@ -1,0 +1,1 @@
+const n="密码需 8-72 位，且字母、数字、符号至少包含两种",a="8-72 位，字母/数字/符号至少两种";function f(e){if(Array.from(e).length<8||new TextEncoder().encode(e).length>72)return!1;let t=!1,s=!1,r=!1;for(const l of e)new RegExp("\\p{L}","u").test(l)?t=!0:new RegExp("\\p{Nd}","u").test(l)?s=!0:r=!0;return[t,s,r].filter(Boolean).length>=2}export{a as N,n as a,f as i};
