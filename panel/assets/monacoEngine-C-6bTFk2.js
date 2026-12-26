@@ -1,1 +1,1 @@
-import{W as o,a as e}from"./monaco-DD-g4mg-.js";import{e as W}from"./monaco-DD-g4mg-.js";import"./app-core-ItD_sGh7-v2.js";globalThis.MonacoEnvironment={getWorker(n,r){return r==="json"?new o:new e}};export{W as monaco};
+import{W as o,a as e}from"./monaco-DD-g4mg-.js";import{e as W}from"./monaco-DD-g4mg-.js";import"./app-core-ItD_sGh7.js";globalThis.MonacoEnvironment={getWorker(n,r){return r==="json"?new o:new e}};export{W as monaco};
